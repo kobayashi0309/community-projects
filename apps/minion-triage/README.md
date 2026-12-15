@@ -102,6 +102,14 @@ minion-triage run --issues-file examples/sample_issues.json \
 Set `GITHUB_TOKEN` in the environment to raise the GitHub API rate limit;
 public repos also work unauthenticated.
 
+## Live run evidence
+
+This agent has been run end-to-end against a real repository
+(`openminion/openminion`) with a real model (Gemini 2.5 Flash) — most
+recently on **2026-12-15**, when it fetched and triaged that day's newest
+open issues. Run outputs, the console log, and test results are collected
+in [`EVIDENCE.md`](EVIDENCE.md).
+
 ## Demo
 
 [`demo/demo.mp4`](demo/demo.mp4) (1 min 35 s) shows a real live run
